@@ -74,7 +74,7 @@ describe('Glycerin (permeierend)', () => {
   it('Zelle plasmolysiert zuerst, deplasmolysiert dann spontan', () => {
     let s = initialState(p);
     let minV = s.V;
-    for (let i = 0; i < 40000; i++) {
+    for (let i = 0; i < 200000; i++) { // 10.000 s Modellzeit
       s = stepRK4(s, p, 0.6, 0.05);
       minV = Math.min(minV, s.V);
     }

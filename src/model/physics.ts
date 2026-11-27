@@ -47,7 +47,7 @@ export const DEFAULT_PARAMS: ModelParams = {
   epsilonMPa: 10,
   temperatureC: 20,
   waterK: 0.01,
-  solutePerm: 0.02,
+  solutePerm: 0.002,
 };
 
 export interface CellState {
